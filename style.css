@@ -1,35 +1,60 @@
 .navbar {
-  background-color: transparent ;
-  box-shadow: none ;
+  background-color: transparent;
+  box-shadow: none;
 }
+
 .dropdown-menu .dropdown-item {
-  color: white;               
+  color: white;
 }
 
 .dropdown-menu .dropdown-item:hover {
-  background-color: #444;     
-  color: #fff;                
+  background-color: #444;
+  color: #fff;
 }
-body{
+
+body {
   perspective: 1px;
   transform-style: preserve-3d;
 }
-.headingOne{
+
+#fire {
+  max-width: 80vw;
+  height: 30vh;
+  display: block;
+  margin: 0 auto;
+  position: relative;
+  z-index: 5;
+  transition: transform 0.1s linear;
+}
+#firer {
+  max-width: 80vw;
+  height: 30vh;
+  display: block;
+  margin: 0 auto;
+  position: relative;
+  z-index: 5;
+  transition: transform 0.1s linear;
+}
+
+
+.headingOne {
   color: white;
   text-shadow: 0 0 5px #00f, 0 0 10px #0ff, 0 0 20px #0ff;
-  transform: scale(1,1,1)translate(-50%,10%);
+  transform: scale(1, 1, 1)translate(-50%, 10%);
 }
-.headingTwo{
+
+.headingTwo {
   color: white;
   text-shadow: 0 0 5px #f00, 0 0 10px #ff8000, 0 0 20px #ff0;
 
 }
-.paraOne{
+
+.paraOne {
   color: rgb(197, 13, 136);
   text-shadow: 0 0 5px #00f, 0 0 10px #0ff, 0 0 20px #0ff;
 }
 
-.anchor{
+.anchor {
   text-decoration: none;
   color: #fff;
   border: solid rgb(197, 13, 136);
@@ -37,61 +62,69 @@ body{
   border-radius: 30px;
   background-color: rgb(197, 13, 136);
 }
-.anchor:hover{
+
+.anchor:hover {
   background-color: transparent;
   color: orange;
-  
+
 }
 
 .parallaxOne {
-      background-image: url('./images/1.jpg');
-      height: 100vh; 
-      background-attachment: fixed;  
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: cover;
-    }
-    .parallaxTwo {
-      background-image: url('./images/2.jpg'); 
-      height: 100vh; 
-      background-attachment: fixed;  
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: cover;
-    }
-.parallaxThree {
-      background-image: url('./images/3.jpg');
-      height: 100vh; 
-      background-attachment: fixed;  
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: cover;
-    }
-.parallaxFour {
-      background-image: url('./images/4.jpg');
-      height: 100vh; 
-      background-attachment: fixed; 
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: cover;
-    }
-.parallaxFive {
-      background-image: url('./images/5.jpg'); 
-      height: 100vh; 
-      background-attachment: fixed;  
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: cover;
-    }
-    .parallaxSix {
-      background-image: url('./images/6.jpg'); 
-      height: 100vh; 
-      background-attachment: fixed;  
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: cover;
-    }
-    span{
-  color: rgb(197, 13, 136);
+  background-image: url('./images/1.jpg');
+  height: 100vh;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
 }
 
+.parallaxTwo {
+  background-image: url('./images/2.jpg');
+  height: 100vh;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.parallaxThree {
+  background-image: url('./images/3.jpg');
+  height: 100vh;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.parallaxFour {
+  background-image: url('./images/4.jpg');
+  height: 100vh;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.parallaxFive {
+  background-image: url('./images/5.jpg');
+  height: 100vh;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.parallaxSix {
+  background-image: url('./images/6.jpg');
+  height: 100vh;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+span {
+  color: rgb(197, 13, 136);
+}
